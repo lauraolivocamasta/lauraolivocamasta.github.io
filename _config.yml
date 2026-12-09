@@ -24,13 +24,14 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Laura Olivo Camasta"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Dominican communicator and researcher. PhD candidate in indigenous studies, focused on the Taíno heritage of the Dominican Republic. Cultural attaché based in Beijing.
+"
+  location         : "Beijing, China"
+  employer         : ""
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "lauramarieoc@gmail.com" 
 
   # Academic websites
   academia         : # URL
