@@ -6,19 +6,19 @@ author_profile: true
 
 ## Forthcoming article
 
-Title of your article, journal name (forthcoming).
+Defining Indigeneity in Modern Dominican Republic: Taíno Resurgence in a Racialized Postcolonial Caribbean, Journal of Critical Race, Indigeneity, and Decolonization (forthcoming).
 [Link to the article](link-here)
 
 ## Doctoral research (Indigenous Studies)
 
-My PhD research focuses on the Taíno heritage of the Dominican Republic. The thesis will be added here when it is complete.
+Visual Ethnography of Taíno Indigenous heritage and resurgence in the Dominican Republic. The thesis will be added here when it is complete. In the meanwhile I thank all the Taíno friends that have made this research possible and acknowledge the lands of the Dominican Republic and Haiti (as well as the Caribbean islands) as a historical Taíno settlement.
 
 ## Master's thesis (Applied Linguistics)
 
-Title of your master's thesis, University, year.
+Ideology in Taiwanese English Senior High School Textbooks of the 9-year and 12-year Curricula: A Critical Discourse Analysis Approach, National Sun Hat-sen University, 2020. Special thanks to my advisor, professor Selim Ben Said.
 [Read the thesis](link-here)
 
 ## Degree thesis (Social Communications)
 
-Title of your thesis in Spanish, Name of University, year. (In Spanish)
+Estudio de la presencia del publicity en noticias de política de primera plana en la prensa gratuita del Distrito Nacional, casos Diario Libre, El Día y Metro, período enero – mayo 2016 (A study of presence of publicity in news about politics in the front page of free press of the National District), Pontifical Universidad Católica Madre y Maestra, 2016. (In Spanish). Special thanks to my advisor, Maria del Pozo, and professor Panky Corcino.
 [Leer la tesis](link-here)
